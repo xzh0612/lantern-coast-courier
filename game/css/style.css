@@ -1,0 +1,35 @@
+/* Lantern Coast Courier: the canvas is the whole game. Full-viewport,
+   no scroll, no chrome — the HUD is drawn in-canvas so screenshots and
+   gameplay are the same picture. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #14202e;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.noscript {
+  color: #f4ead8;
+  text-align: center;
+  padding: 3rem 1rem;
+  font-size: 1.1rem;
+}
